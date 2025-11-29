@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">                               <!-- Character encoding for proper text display -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- Responsive design for mobile -->
+    <title>Sign Up - Login App</title>                   <!-- Page title shown in browser tab -->
+    <link rel="stylesheet" href="styles.css">            <!-- Link to CSS stylesheet -->
+</head>
+<body class="auth-page">
+    <div class="auth-container">                              <!-- Main container for centering content -->
+        <div class="form-card">                          <!-- Card container for form content -->
+            <h2>Sign Up</h2>                             <!-- Page heading -->
+            
+            <!-- Signup form with ID for JavaScript handling -->
+            <form id="signupForm">
+                <!-- Username input field -->
+                <div class="form-group">
+                    <label for="username">Username:</label>      <!-- Label for username field -->
+                    <input type="text" id="username" name="username" required>  <!-- Username input with validation -->
+                </div>
+                
+                <!-- Email input field -->
+                <div class="form-group">
+                    <label for="email">Email:</label>            <!-- Label for email field -->
+                    <input type="email" id="email" name="email" required>  <!-- Email input with validation -->
+                </div>
+                
+                <!-- Password input field -->
+                <div class="form-group">
+                    <label for="password">Password:</label>      <!-- Label for password field -->
+                    <input type="password" id="password" name="password" required>  <!-- Password input with validation -->
+                </div>
+                
+                <!-- Submit button -->
+                <button type="submit" class="btn btn-primary">Sign Up</button>
+                
+                <!-- Link to login page for existing users -->
+                <div class="form-footer">
+                    <p>Already have an account? <a href="/login">Login here</a></p>
+                </div>
+            </form>
+            
+            <!-- Message container for displaying success/error messages -->
+            <div id="message" class="message"></div>
+        </div>
+    </div>
+
+    <!-- Link to JavaScript file for form handling -->
+    <script src="signup.js"></script>
+</body>
+</html>

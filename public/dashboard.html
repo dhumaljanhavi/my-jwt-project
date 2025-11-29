@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Login App</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="dashboard-sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="username-container">
+                    <div class="user-logo">👤</div>
+                    <div class="username-text">@username</div>
+                </div>
+            </div>
+            <button class="btn"><span>🏠</span> Dashboard</button>
+            <button class="btn"><span>📁</span> Projects</button>
+            <button class="btn"><span>✅</span> Tasks</button>
+            <button class="btn"><span>⚙️</span> Settings</button>
+            <button class="btn" id="logoutBtn"><span>🚪</span> Logout</button>
+        </div>
+
+        <div class="dashboard-main">
+            <h1>Dashboard</h1>
+            <div class="dashboard-card">
+
+
+                <div class="user-info">
+                    <h3>👋 Welcome back!</h3>
+                    <div class="user-detail"><strong>Email:</strong> <span id="email"></span></div>
+                    <div class="user-detail"><strong>Username:</strong> <span id="username"></span></div>
+                    <div class="user-detail"><strong>Member Since:</strong> <span id="memberSince"></span></div>
+                </div>
+
+
+                <div class="study-box">
+                    <h3>📚 Study Tips</h3>
+                    <ul class="study-list">
+                        <li><strong>Plan Daily:</strong> Schedule 2 hours of focused study.</li>
+                        <li><strong>Use Time Blocks:</strong> Study 25 mins, then take a 5 min break.</li>
+                        <li><strong>Stay Organized:</strong> Keep notes sorted by subject.</li>
+                        <li><strong>Active Recall:</strong> Practice with flashcards & quizzes.</li>
+                        <li><strong>Stay Consistent:</strong> Review older topics regularly.</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">24</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">187</div>
+                    <div class="stat-label">Tasks Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+            </div>
+
+            <div class="activity-feed">
+                <h3>📈 Recent Activity</h3>
+                <div class="activity-item">
+                    <div class="activity-icon">✓</div>
+                    <div class="activity-content">
+                        <div class="activity-title">Project "Website Redesign" completed</div>
+                        <div class="activity-time">2 hours ago</div>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="activity-icon">📝</div>
+                    <div class="activity-content">
+                        <div class="activity-title">Updated profile information</div>
+                        <div class="activity-time">1 day ago</div>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="activity-icon">🎉</div>
+                    <div class="activity-content">
+                        <div class="activity-title">Reached 100 completed tasks milestone</div>
+                        <div class="activity-time">3 days ago</div>
+                    </div>
+                </div>
+
+                <div id="message" class="message"></div>
+
+            </div>
+        </div>
+
+
+        <script src="dashboard.js"></script>
+</body>
+
+</html>

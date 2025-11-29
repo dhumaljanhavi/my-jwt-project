@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">                               <!-- Character encoding for proper text display -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- Responsive design for mobile -->
+    <title>Login - Login App</title>                     <!-- Page title shown in browser tab -->
+    <link rel="stylesheet" href="styles.css">            <!-- Link to CSS stylesheet -->
+</head>
+<body class="auth-page">
+    <div class="auth-container">                              <!-- Main container for centering content -->
+        <div class="form-card">                          <!-- Card container for form content -->
+            <h2>Login</h2>                               <!-- Page heading -->
+            
+            <!-- Login form with ID for JavaScript handling -->
+            <form id="loginForm">
+                <!-- Email input field -->
+                <div class="form-group">
+                    <label for="email">Email:</label>            <!-- Label for email field -->
+                    <input type="email" id="email" name="email" required>  <!-- Email input with validation -->
+                </div>
+                
+                <!-- Password input field -->
+                <div class="form-group">
+                    <label for="password">Password:</label>      <!-- Label for password field -->
+                    <input type="password" id="password" name="password" required>  <!-- Password input with validation -->
+                </div>
+                
+                <!-- Submit button -->
+                <button type="submit" class="btn btn-primary">Login</button>
+                
+                <!-- Link to signup page for new users -->
+                <div class="form-footer">
+                    <p>Don't have an account? <a href="/signup">Sign up here</a></p>
+                </div>
+            </form>
+            
+            <!-- Message container for displaying success/error messages -->
+            <div id="message" class="message"></div>
+        </div>
+    </div>
+
+    <!-- Link to JavaScript file for form handling -->
+    <script src="login.js"></script>
+</body>
+</html>
